@@ -1,0 +1,6 @@
+{
+  "name": "app-tool74",
+  "version": "1.0.4",
+  "private": true,
+  "scripts": {"start": "node ."}
+}
